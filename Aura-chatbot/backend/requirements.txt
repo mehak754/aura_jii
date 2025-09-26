@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+transformers
+torch
+librosa
+numpy
+soundfile
+scikit-learn
+opencv-python
+fer
+speechbrain
+openai
